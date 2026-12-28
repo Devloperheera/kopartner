@@ -1,0 +1,4 @@
+# Ignore secrets; keep example template
+*
+!.gitignore
+!firebase-service-account.EXAMPLE.json

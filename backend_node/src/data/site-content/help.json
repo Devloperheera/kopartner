@@ -1,0 +1,50 @@
+{
+  "title": "How can we help you?",
+  "subtitle": "Find answers and get support",
+  "categories": [
+    {
+      "icon": "Users",
+      "title": "Getting Started",
+      "description": "Learn how to use KoPartner",
+      "link": "/faq"
+    },
+    {
+      "icon": "Shield",
+      "title": "Safety & Security",
+      "description": "Your safety is our priority",
+      "link": "/code-of-conduct"
+    },
+    {
+      "icon": "CreditCard",
+      "title": "Payments & Refunds",
+      "description": "Billing and refund information",
+      "link": "/refund"
+    },
+    {
+      "icon": "Book",
+      "title": "Policies",
+      "description": "Terms, privacy, and guidelines",
+      "link": "/terms"
+    }
+  ],
+  "popular_topics": [
+    "How do I register as a KoPartner?",
+    "How does payment work?",
+    "What if I need to cancel?",
+    "How are kopartners verified?"
+  ],
+  "emergency": {
+    "title": "Emergency Support",
+    "message": "If you're in immediate danger, call local authorities first.",
+    "contacts": [
+      { "label": "Police", "value": "100" },
+      { "label": "Women Helpline", "value": "1091" }
+    ]
+  },
+  "support": {
+    "title": "Need Direct Support?",
+    "phone": "8796371910",
+    "email": "help@kopartner.in",
+    "hours": "Mon-Sat, 10 AM - 6 PM"
+  }
+}

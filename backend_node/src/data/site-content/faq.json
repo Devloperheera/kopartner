@@ -1,0 +1,148 @@
+{
+  "sections": [
+    {
+      "key": "general",
+      "title": "General Questions",
+      "items": [
+        {
+          "question": "What is KoPartner?",
+          "answer_html": "<p class=\"mb-4 text-gray-700 leading-8\">KoPartner is India's #1 Professional Social Support Services Platform operated by SET INDIA BUSINESS PVT LTD. With millions of registered KoPartners across ALL Indian pin codes, we connect individuals who need companionship and assistance with verified, professional KoPartners for services like Elder Care, Hangingout, Movie Partners, Shopping Buddies, Medical Support, Clubbing, Travel Partners, and more.</p><p class=\"text-gray-700 leading-8\">IMPORTANT: KoPartner is NOT a dating service, matrimonial platform, or escort service. All interactions are strictly professional and consent-first.</p>"
+        },
+        {
+          "question": "Is KoPartner a dating app or escort service?",
+          "answer_html": "<p class=\"mb-4 text-gray-700 leading-8\">ABSOLUTELY NOT. KoPartner is a professional social support services platform ONLY. All services are strictly professional and non-romantic. Any romantic, sexual, or dating activities are STRICTLY PROHIBITED and will result in immediate account termination without refund. We maintain zero-tolerance for any violation of professional boundaries.</p><p class=\"text-gray-700 leading-8\">KoPartner operates as a legitimate technology intermediary under the Information Technology Act, 2000.</p>"
+        },
+        {
+          "question": "Who can use KoPartner?",
+          "answer_html": "<p class=\"mb-4 text-gray-700 leading-8\">KoPartner is available to all individuals above 18 years of age residing in India. Users must have a valid Indian mobile number and agree to our Terms of Service, Privacy Policy, and Code of Conduct.</p><p class=\"text-gray-700 leading-8\">As a Client: Book professional social support services</p><p class=\"text-gray-700 leading-8\">As a KoPartner: Register to provide services and earn (membership required)</p>"
+        },
+        {
+          "question": "Is KoPartner available in my area?",
+          "answer_html": "<p class=\"text-gray-700 leading-8\">YES! KoPartner operates across ALL of India - every state, every district, and every pin code. With millions of registered KoPartners nationwide, we have comprehensive coverage from metropolitan cities to small towns. Simply enter your pin code to find available KoPartners in your area.</p>"
+        }
+      ]
+    },
+    {
+      "key": "safety",
+      "title": "Safety & Security",
+      "items": [
+        {
+          "question": "Is KoPartner safe to use?",
+          "answer_html": "<p class=\"mb-4 text-gray-700 leading-8\">Safety is our highest priority. We implement multiple security measures:</p><ul class=\"space-y-2 text-gray-700 leading-8\"><li>• AI-powered profile verification</li><li>• Government ID verification for KoPartners</li><li>• SOS emergency button in app</li><li>• 24/7 safety monitoring team</li><li>• Secure payment verification (no card data stored)</li><li>• User ratings and reviews</li><li>• Strict Code of Conduct enforcement</li><li>• Confidential reporting system</li></ul><p class=\"mt-4 text-gray-700 leading-8\">We comply with IT Act, 2000 and IT (Reasonable Security Practices) Rules, 2011 for data protection.</p>"
+        },
+        {
+          "question": "How are KoPartners verified?",
+          "answer_html": "<p class=\"mb-4 text-gray-700 leading-8\">Every KoPartner undergoes a comprehensive verification process:</p><ol class=\"space-y-2 text-gray-700 leading-8\"><li>1. Mobile number OTP verification</li><li>2. Profile photo AI verification</li><li>3. Government ID verification (Aadhaar/PAN)</li><li>4. Background information review</li><li>5. Terms &amp; Code of Conduct acceptance</li></ol><p class=\"mt-4 text-gray-700 leading-8\">Verified profiles are marked with a verification badge. We recommend only booking verified KoPartners.</p>"
+        },
+        {
+          "question": "What is the SOS feature?",
+          "answer_html": "<p class=\"mb-4 text-gray-700 leading-8\">The SOS feature is an emergency safety button available in the KoPartner app. When activated:</p><ul class=\"space-y-2 text-gray-700 leading-8\"><li>• Immediately alerts our 24/7 safety team</li><li>• Shares your real-time location</li><li>• Notifies your emergency contacts</li><li>• Triggers immediate response protocol</li></ul><p class=\"mt-4 text-gray-700 leading-8\">Both Clients and KoPartners have access to this feature for any safety concerns.</p>"
+        },
+        {
+          "question": "What if I face misconduct or harassment?",
+          "answer_html": "<p class=\"mb-4 text-gray-700 leading-8\">Report immediately through these channels:</p><ul class=\"space-y-2 text-gray-700 leading-8\"><li>• In-app Report feature</li><li>• Email: safety@kopartner.in</li><li>• Grievance: grievance@kopartner.in</li></ul><p class=\"mt-4 text-gray-700 leading-8\">We investigate all reports within 24 hours. Depending on severity, actions include warnings, suspension, permanent bans, and reporting to law enforcement. All reports are handled confidentially.</p><p class=\"mt-4 text-gray-700 leading-8\">We maintain zero-tolerance for misconduct.</p>"
+        }
+      ]
+    },
+    {
+      "key": "payments",
+      "title": "Payments & Pricing",
+      "items": [
+        {
+          "question": "What are the service charges?",
+          "answer_html": "<p class=\"mb-4 text-gray-700 leading-8\">Our transparent pricing (subject to 18% GST):</p><ul class=\"space-y-2 text-gray-700 leading-8\"><li>• Movie Partner: ₹4,500/hour</li><li>• In-Person Meeting: ₹2,000/hour</li><li>• Elder Care: ₹1,000/hour</li><li>• Hangingout: ₹1,500/hour</li><li>• Clubbing: ₹4,500/hour</li><li>• Shopping Buddy: ₹2,000/hour</li><li>• Medical Support: ₹2,000/hour</li><li>• Domestic Help: ₹2,000/hour</li><li>• Travel Partner: ₹2,000/hour</li><li>• Event Partner: ₹2,000/hour</li><li>• City Tour Partner: ₹2,000/hour</li><li>• Gaming Partner (Physical): ₹1,800/hour</li><li>• Concert Partner: ₹2,000/hour</li><li>• Coffee Partner: ₹1,500/hour</li><li>• Cafe &amp; Food Partner: ₹2,000/hour</li><li>• Professional Networking Partner: ₹1,500/hour</li></ul><p class=\"mt-4 text-gray-700 leading-8\">All prices are displayed upfront before booking.</p>"
+        },
+        {
+          "question": "How do I make payments?",
+          "answer_html": "<p class=\"mb-4 text-gray-700 leading-8\">Payments are made via PhonePe QR code:</p><ol class=\"space-y-2 text-gray-700 leading-8\"><li>1. Select your services and duration</li><li>2. Scan the displayed QR code using any UPI app</li><li>3. Pay to: SET INDIA BUSINESS PVT LTD</li><li>4. Upload payment screenshot</li><li>5. Our AI verifies the payment automatically</li></ol><p class=\"mt-4 text-gray-700 leading-8\">IMPORTANT: We do NOT store any payment card details, bank account information, or UPI credentials.</p>"
+        },
+        {
+          "question": "Does KoPartner store my payment details?",
+          "answer_html": "<p class=\"mb-4 text-gray-700 leading-8\">NO. KoPartner does NOT collect, store, process, or retain:</p><ul class=\"space-y-2 text-gray-700 leading-8\"><li>• Credit/Debit card numbers</li><li>• CVV or card security codes</li><li>• Bank account details</li><li>• UPI PIN or credentials</li><li>• Net banking passwords</li></ul><p class=\"mt-4 text-gray-700 leading-8\">All payments are direct UPI transfers to our verified business account. This protects you from any potential cyber fraud.</p>"
+        },
+        {
+          "question": "What are the KoPartner membership plans?",
+          "answer_html": "<p class=\"mb-4 text-gray-700 leading-8\">To become a registered KoPartner and start earning:</p><ul class=\"space-y-2 text-gray-700 leading-8\"><li>• 6 Months: ₹199 + ₹36 GST = ₹235</li><li>• 1 Year: ₹499 + ₹90 GST = ₹589 (MOST POPULAR)</li><li>• Lifetime: ₹999 + ₹180 GST = ₹1,179</li></ul><p class=\"mt-4 text-gray-700 leading-8\">Current Offer: Up to 60% OFF!</p><p class=\"mt-4 text-gray-700 leading-8\">IMPORTANT: Membership fees are STRICTLY NON-REFUNDABLE under any circumstances.</p>"
+        },
+        {
+          "question": "What is the refund policy?",
+          "answer_html": "<p class=\"mb-4 text-gray-700 leading-8\">MEMBERSHIP: Strictly NON-REFUNDABLE under any circumstances.</p><p class=\"mb-2 text-gray-700 leading-8\">SERVICE BOOKINGS:</p><ul class=\"space-y-2 text-gray-700 leading-8\"><li>• Cancel 24+ hours before: 100% refund to KoPartner Wallet</li><li>• Cancel 12-24 hours before: 50% refund to KoPartner Wallet</li><li>• Cancel &lt;12 hours or no-show: No refund</li></ul><p class=\"mt-4 text-gray-700 leading-8\">IMPORTANT: ALL refunds are credited to your KoPartner Wallet ONLY for use on future bookings. NO cash refunds, bank transfers, or UPI refunds will be processed.</p>"
+        },
+        {
+          "question": "What is KoPartner Wallet?",
+          "answer_html": "<p class=\"mb-4 text-gray-700 leading-8\">KoPartner Wallet is your in-app credit balance for refunds and future bookings:</p><ul class=\"space-y-2 text-gray-700 leading-8\"><li>• Receives service refund credits</li><li>• Can ONLY be used for bookings on KoPartner</li><li>• NON-transferable to other users</li><li>• NON-withdrawable to bank/UPI</li><li>• No expiry (while account active)</li><li>• Forfeited on account termination</li></ul><p class=\"mt-4 text-gray-700 leading-8\">Wallet credits have no cash value.</p>"
+        }
+      ]
+    },
+    {
+      "key": "partners",
+      "title": "For KoPartners",
+      "items": [
+        {
+          "question": "How much can I earn as a KoPartner?",
+          "answer_html": "<p class=\"mb-4 text-gray-700 leading-8\">KoPartners can earn attractive income depending on services, duration, and booking frequency. Typical service rates range from ₹1,000/hour to ₹4,500/hour.</p><p class=\"text-gray-700 leading-8\">Your actual earnings depend on your availability, profile quality, service category, ratings, and location demand.</p>"
+        },
+        {
+          "question": "How do I become a KoPartner?",
+          "answer_html": "<p class=\"mb-4 text-gray-700 leading-8\">Simple 5-step process:</p><ol class=\"space-y-2 text-gray-700 leading-8\"><li>1. Visit kopartner.in → Click 'Become a KoPartner'</li><li>2. Register with your mobile number (OTP verification)</li><li>3. Complete your profile (photo, bio, services, rates)</li><li>4. Pay membership fee (from ₹199 only)</li><li>5. Upload payment screenshot for AI verification</li></ol><p class=\"mt-4 text-gray-700 leading-8\">Once verified, your profile goes live and you can start receiving bookings!</p>"
+        },
+        {
+          "question": "How do I receive my earnings?",
+          "answer_html": "<p class=\"mb-4 text-gray-700 leading-8\">Earnings are transferred directly to your registered bank account:</p><ul class=\"space-y-2 text-gray-700 leading-8\"><li>• Automatic processing after each completed booking</li><li>• 80% of service fee is your share</li><li>• Bank transfer within 24-48 hours</li><li>• Track all earnings in your dashboard</li><li>• Monthly statements available</li></ul><p class=\"mt-4 text-gray-700 leading-8\">Ensure your bank details are accurate in your profile.</p>"
+        },
+        {
+          "question": "Can I set my own service rates?",
+          "answer_html": "<p class=\"mb-4 text-gray-700 leading-8\">While we have base rates for consistency, experienced KoPartners have flexibility:</p><ul class=\"space-y-2 text-gray-700 leading-8\"><li>• New KoPartners: Follow base rates</li><li>• Premium KoPartners (high ratings, experience): Can set higher rates</li><li>• Custom services: Pricing flexibility within guidelines</li></ul><p class=\"mt-4 text-gray-700 leading-8\">Final pricing is always transparent to Clients before booking.</p>"
+        },
+        {
+          "question": "Do I get guaranteed bookings?",
+          "answer_html": "<p class=\"text-gray-700 leading-8\">No, bookings are not guaranteed. Your success as a KoPartner depends on:<br><br>• Profile quality and completeness<br>• Service ratings and reviews<br>• Competitive pricing<br>• Availability and response time<br>• Location and service demand<br><br>We recommend maintaining high ratings and positive reviews to attract more bookings.</p>"
+        }
+      ]
+    },
+    {
+      "key": "booking",
+      "title": "Booking & Services",
+      "items": [
+        {
+          "question": "How do I book a KoPartner?",
+          "answer_html": "<p class=\"mb-4 text-gray-700 leading-8\">Easy booking process:</p><ol class=\"space-y-2 text-gray-700 leading-8\"><li>1. Sign up/Login with your mobile number</li><li>2. Enter your pin code (we cover all India)</li><li>3. Select your required services and duration</li><li>4. Pay via QR code (PhonePe/UPI)</li><li>5. Upload payment screenshot</li><li>6. AI verifies → Browse available KoPartners</li><li>7. Select and confirm your booking</li></ol><p class=\"mt-4 text-gray-700 leading-8\">You'll receive confirmation with KoPartner details.</p>"
+        },
+        {
+          "question": "How do I choose a KoPartner?",
+          "answer_html": "<p class=\"mb-4 text-gray-700 leading-8 font-bold\">IMPORTANT: The selection of a KoPartner is ENTIRELY YOUR RESPONSIBILITY based on:</p><ul class=\"space-y-2 text-gray-700 leading-8\"><li>• Your personal preference and requirements</li><li>• Profile information and photos</li><li>• Ratings and reviews from other users</li><li>• Service offerings and availability</li><li>• Location proximity</li></ul><p class=\"mt-4 text-gray-700 leading-8\">We do NOT influence or control your choice in any manner. KoPartner is not responsible for your selection or satisfaction with the chosen KoPartner.</p>"
+        },
+        {
+          "question": "Can I cancel a booking?",
+          "answer_html": "<p class=\"mb-4 text-gray-700 leading-8\">Yes, you can cancel through 'My Bookings':</p><ul class=\"space-y-2 text-gray-700 leading-8\"><li>• 24+ hours before: 100% refund to Wallet</li><li>• 12-24 hours before: 50% refund to Wallet</li><li>• &lt;12 hours before: No refund</li><li>• No-show: No refund</li></ul><p class=\"mt-4 text-gray-700 leading-8\">KoPartner cancellation: 100% refund to your Wallet</p>"
+        },
+        {
+          "question": "What if the KoPartner doesn't show up?",
+          "answer_html": "<p class=\"mb-4 text-gray-700 leading-8\">In case of KoPartner no-show:</p><ol class=\"space-y-2 text-gray-700 leading-8\"><li>1. Report immediately through the app</li><li>2. Our team investigates within 24 hours</li><li>3. 100% refund credited to your Wallet</li><li>4. KoPartner faces penalties</li></ol><p class=\"mt-4 text-gray-700 leading-8\">Always use platform features to document and report issues.</p>"
+        }
+      ]
+    },
+    {
+      "key": "legal",
+      "title": "Legal & Compliance",
+      "items": [
+        {
+          "question": "Is KoPartner legal?",
+          "answer_html": "<p class=\"mb-4 text-gray-700 leading-8\">Yes, KoPartner is a fully legal platform operating as a registered intermediary under Indian law:</p><ul class=\"space-y-2 text-gray-700 leading-8\"><li>• Operated by SET INDIA BUSINESS PVT LTD (registered company)</li><li>• Compliant with Information Technology Act, 2000</li><li>• Follows IT (Intermediary Guidelines) Rules, 2021</li><li>• Adheres to Consumer Protection Act, 2019</li><li>• All services are professional and legal</li></ul><p class=\"mt-4 text-gray-700 leading-8\">We are NOT a dating, escort, or adult services platform.</p>"
+        },
+        {
+          "question": "Can I claim cyber fraud against KoPartner?",
+          "answer_html": "<p class=\"mb-4 text-gray-700 leading-8 font-bold\">NO. KoPartner does not collect, store, or process any financial information:</p><ul class=\"space-y-2 text-gray-700 leading-8\"><li>• No card details stored</li><li>• No bank credentials stored</li><li>• No UPI PINs captured</li><li>• All payments are voluntary UPI transfers</li></ul><p class=\"mt-4 text-gray-700 leading-8\">Since we don't handle financial data, cyber fraud claims are not applicable. All payments are your voluntary choice made through your own banking app.</p>"
+        },
+        {
+          "question": "What is KoPartner's liability?",
+          "answer_html": "<p class=\"mb-4 text-gray-700 leading-8\">As an intermediary under IT Act, 2000 (Section 79), KoPartner:</p><ul class=\"space-y-2 text-gray-700 leading-8\"><li>• Is NOT liable for User-to-User disputes</li><li>• Is NOT responsible for KoPartner conduct</li><li>• Does NOT guarantee service quality</li><li>• Maximum liability limited to ₹1,000</li></ul><p class=\"mt-4 text-gray-700 leading-8\">Users assume responsibility for their selections and interactions. Read our full Terms for complete liability details.</p>"
+        },
+        {
+          "question": "How do I contact support?",
+          "answer_html": "<p class=\"mb-4 text-gray-700 leading-8\">Multiple support channels:</p><ul class=\"space-y-2 text-gray-700 leading-8\"><li>• Email: support@kopartner.in</li><li>• Safety Issues: safety@kopartner.in</li><li>• Grievance: grievance@kopartner.in</li><li>• Legal: legal@kopartner.in</li></ul><p class=\"mt-4 text-gray-700 leading-8\">In-app support also available. Response within 24-48 hours.</p>"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "intro": "We're here to help! Reach out to us anytime.",
+  "cards": [
+    {
+      "type": "phone",
+      "title": "Phone",
+      "value": "8796371910",
+      "note": "Mon-Sat, 10 AM - 6 PM"
+    },
+    {
+      "type": "email",
+      "title": "Email",
+      "value": "help@kopartner.in",
+      "note": "Response within 24 hours"
+    },
+    {
+      "type": "location",
+      "title": "Location",
+      "value": "Serving major cities across India",
+      "note": ""
+    },
+    {
+      "type": "hours",
+      "title": "Business Hours",
+      "value": "Monday - Saturday, 10:00 AM - 6:00 PM",
+      "note": ""
+    }
+  ],
+  "form": {
+    "title": "Send us a message",
+    "submit_label": "Send Message",
+    "success_message": "Thank you! We'll get back to you soon."
+  }
+}

@@ -1,0 +1,15 @@
+issues.txt
+docs
+docs/*
+*.csv
+# secrets / local data
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.pem
+*.key
+node_modules/
+*.db
+frontend/notes
+frontend/returncredit
